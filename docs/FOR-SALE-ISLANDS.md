@@ -1,6 +1,6 @@
 # Islands for sale — full list
 
-**Last updated:** 2026-11-30  
+**Last updated:** 2026-12-07  
 **Total islands with listings:** **42**  
 
 > **Where to look**
@@ -20,7 +20,7 @@
 | Scotland | 12 |
 | Wales | 1 |
 
-**Last discovery run:** 2026-11-30T18:15:07  
+**Last discovery run:** 2026-12-07T18:20:54  
 **Added that run:** 0  
 **Removed that run:** 0  
 
